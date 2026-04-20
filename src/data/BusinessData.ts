@@ -1,0 +1,26 @@
+export const business = {
+  name: "Lela's Cleaning Services",
+  tagline: "Spotless Homes. Reliable Care.",
+  description: "London's trusted residential and commercial cleaning service — thorough, reliable, and always on time.",
+  phone: "(519) 615-8357",
+  tel: "tel:+15196158357",
+  address: "Serving Pond Mills, East London & Surrounding Areas",
+  neighbourhood: "East London & Surrounding Areas",
+  hours: "Mon–Sat: 8am–6pm",
+  rating: "5.0",
+  reviews: "50+",
+  heroImage: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80",
+  services: [
+    { title: "Residential Cleaning", description: "Regular weekly, bi-weekly or monthly home cleaning tailored to your schedule.", image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", slug: "residential-cleaning" },
+    { title: "Deep Cleaning", description: "Top-to-bottom intensive cleaning for move-ins, move-outs, or seasonal refreshes.", image: "https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=800&q=80", slug: "deep-cleaning" },
+    { title: "Commercial Cleaning", description: "Professional cleaning for offices, retail spaces, and commercial properties.", image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80", slug: "commercial-cleaning" },
+    { title: "Move In / Move Out", description: "Thorough cleaning to make your new place shine or leave your old one spotless.", image: "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80", slug: "move-in-out" },
+    { title: "Post-Construction", description: "Dust, debris, and residue removal after renovations or new builds.", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80", slug: "post-construction" },
+    { title: "Airbnb / Rental Cleaning", description: "Fast, reliable turnovers to keep your rental property guest-ready.", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80", slug: "airbnb-cleaning" },
+  ],
+  reviews_list: [
+    { name: "Jennifer R.", text: "Third cleaning service I've tried in London — and I'm not switching again. Kind, punctual, and hard working.", stars: 5 },
+    { name: "Marcus T.", text: "They treat your home like their own. Absolutely spotless every single time.", stars: 5 },
+    { name: "Lisa O.", text: "Professional, reliable, and incredibly thorough. I recommend Lela's to everyone.", stars: 5 },
+  ],
+}
